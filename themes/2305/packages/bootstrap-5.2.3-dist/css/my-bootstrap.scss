@@ -1,0 +1,26 @@
+$primary: #16d686;
+$secondary: rgb(40, 171, 132);
+$success: #f94028;
+$info: grey;
+$warning: orange;
+$danger: brown;
+$light: white;
+$dark: black;
+$body-bg: #3afaaa;
+$link-color: yellow; 
+$body-color: black;
+$form-label-color: black;
+
+$input-border-width: 0;
+$input-bg: #f3f3f3;
+$input-border-color: #03804c;
+$input-border-radius: 20px;
+$input-color: black;
+
+@import "../../bootstrap-5.2.3/scss/bootstrap.scss";
+
+:root {
+    @each $name, $value in $grid-breakpoints {
+    --bs-breakpoint-#{$name}: #{$value};
+  }
+}

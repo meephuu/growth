@@ -1,0 +1,34 @@
+body {
+    background-color: white;
+    /* background-image: url(../images/w.jpg); */
+    color: black;  
+}
+
+form#register, form#login {
+    background-color: cornsilk;
+    border: 10px;
+    padding: 20px;
+}
+
+div.col-10 {
+    background-color: cornsilk;
+    border: 10px;
+    padding: 20px;
+}
+
+div.container {
+    margin-top: 50px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 150%;
+}
+
+form#login input {
+    /* font-size: 100px; */
+}
+
+button.btn {
+    margin: 15px;
+}
